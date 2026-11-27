@@ -7,6 +7,8 @@
 @theme{
   --color-primary:#4CFF69;
   --font-freaky:"Freaky";
+  --color-dark:#02090D;
+  --color-dark-secondary:#06202C;
 }
 
 .container{
@@ -14,10 +16,13 @@
 }
 
 body{
-  background-color :  #02090D;
-  overflow-x: hidden;
+  background-color :  var(--color-dark);
 }
-
+#root{
+  overflow-x: hidden;
+  min-height: 100vh;
+  position: relative;
+}
 button{
   cursor:pointer;
 }

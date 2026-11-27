@@ -6,7 +6,7 @@ export default function AppLayout() {
   return (
     <>
         <Header/>
-        <main>
+        <main className='flex flex-col gap-6'>
             <Outlet/>
         </main>
         

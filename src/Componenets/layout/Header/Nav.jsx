@@ -16,7 +16,7 @@ export default function Nav() {
     function closeMenu(){setShow(false)}
     return (
         <>
-            <nav className='border border-[#134E4A] rounded-full bg-[#061821] p-2  lg:block hidden'>
+            <nav className='border border-[#134E4A] rounded-full bg-[#061821] p-2  lg:block hidden w-full'>
                 <ul className='h-full flex items-center justify-center gap-2  '>
                     <li className=''>
                         <NavLink to="/characters" className={linkClasses} ><FaUserGroup/> Characters</NavLink>
@@ -32,7 +32,7 @@ export default function Nav() {
             <>
             <button className="lg:hidden flex justify-center items-center size-10 border border-[#134E4A] rounded-full bg-[#061821] text-white" onClick={showMenu}><RxHamburgerMenu/></button>
                 {
-                        <nav className={`h-screen border  lg:hidden absolute ${show ? 'right-0' : '-right-full'} transition-all duration-300 top-0 w-[80%] max-w-xs bg-[#071923] p-2`}>
+                        <nav className={`h-screen border z-20  lg:hidden absolute ${show ? 'right-0' : '-right-full'} transition-all duration-300 top-0 w-screen max-w-xs bg-[#071923] p-2`}>
                             <div className='flex justify-end gap-2'>
                                 <ModeToggle/>
                                 <button onClick={closeMenu} className='flex justify-center items-center size-10 border border-[#134E4A] rounded-xl bg-[#0B202A] text-white'><IoMdClose/></button>
