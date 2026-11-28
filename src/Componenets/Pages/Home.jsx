@@ -1,6 +1,8 @@
 import React from "react";
 import { FaAngleRight } from "react-icons/fa6";
 import FilterBar from "../ui/FilterBar";
+import FreakyButton from "../ui/FreakyButton";
+import CharacterCard from "../ui/CharacterCard";
 
 export default function Home() {
   return (
@@ -21,12 +23,12 @@ export default function Home() {
                 Discover characters, episodes, and locations from the chaotic
                 world of Rick and Morty.{" "}
               </p>
-              <button className="flex items-center gap-1 bg-primary w-fit text-black px-7 py-3 rounded-full font-bold hover:drop-shadow-[0_0_10px_#4CFF69] duration-300">
+              <FreakyButton>
                 Start Exploring
                 <span>
                   <FaAngleRight />
                 </span>
-              </button>
+                </FreakyButton>
             </div>
           </div>
           <div className="container lg:absolute lg:left-0 lg:top-0 lg:w-full lg:h-full z-0 lg:rounded-none rounded-2xl">
@@ -42,6 +44,16 @@ export default function Home() {
     <section>
       <div className="container">
         <FilterBar/>
+      </div>
+    </section>
+    <section>
+      <div className="container">
+          <div className="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-4">
+            <CharacterCard/>
+            <CharacterCard/>
+            <CharacterCard/>
+            <CharacterCard/>
+          </div>
       </div>
     </section>
     </>

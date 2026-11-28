@@ -26,3 +26,6 @@ body{
 button{
   cursor:pointer;
 }
+input:focus-within,select:focus-within{
+    box-shadow: 0px 0px var(--primary);
+}
